@@ -1,0 +1,23 @@
+{
+  "name": "site-web-dev",
+  "version": "1.0.0",
+  "description": "Un projet de site web de développement web.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'"
+  },
+  "keywords": [
+    "web",
+    "development",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
